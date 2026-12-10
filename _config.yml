@@ -1,0 +1,29 @@
+title: Vật Liệu Plus
+description: >-
+  Công Ty TNHH Thương Mại & Xây Dựng Vật Liệu Plus - Một trong những công ty đầu ngành về mảng
+  cung cấp vật liệu xây dựng tại Việt Nam. Sản phẩm: tấm cemboard, tấm xi măng giả gỗ, tấm lam sóng nhựa,
+  tấm PVC vân đá, tấm nhựa nano, sàn nhựa hèm khóa, dán keo và ngoài trời, tấm đa năng sợi than tre,
+  tấm panel giả gỗ ốp tường, ngói màu SCG Thái Lan, sơn giả gỗ, tấm Alu.
+url: https://vatlieuplus.github.io
+baseurl: ""
+lang: vi
+timezone: Asia/Ho_Chi_Minh
+permalink: /:title/
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author:
+  name: Vật Liệu Plus
+  email: vatlieuplus@gmail.com
+header_pages:
+  - gioi-thieu.md
+show_excerpts: true
+minima:
+  social_links:
+    facebook: vatlieuplus
+    linkedin: vatlieuplus
+    pinterest: vatlieuplus
+exclude:
+  - README.md
