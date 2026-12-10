@@ -14,16 +14,15 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-author:
-  name: Vật Liệu Plus
-  email: vatlieuplus@gmail.com
+author: Vật Liệu Plus
+email: vatlieuplus@gmail.com
+facebook_username: vatlieuplus
+linkedin_username: vatlieuplus
+pinterest_username: vatlieuplus
 header_pages:
   - gioi-thieu.md
 show_excerpts: true
 minima:
-  social_links:
-    facebook: vatlieuplus
-    linkedin: vatlieuplus
-    pinterest: vatlieuplus
+  date_format: "%d/%m/%Y"
 exclude:
   - README.md
